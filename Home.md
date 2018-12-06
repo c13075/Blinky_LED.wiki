@@ -6,4 +6,4 @@ Welcome to the Blinky_LED wiki!
 
 ## asdf
 ### ssss
-[next page](github.com/c13075/Blinky_LED/wiki/test1)
+[next page](test1)
